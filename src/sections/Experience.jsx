@@ -14,7 +14,6 @@ export default function Experience() {
           <SectionHeading
             label="Professional Experience"
             title="Career Timeline"
-            subtitle="Placeholder entries are provided below—update them with your actual companies, dates, and responsibilities."
           />
         </Reveal>
 

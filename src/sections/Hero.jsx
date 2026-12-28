@@ -79,7 +79,7 @@ export default function Hero() {
               </h1>
             </div>
 
-            <p className="hero-reveal hero-reveal-4 font-body text-base sm:text-lg text-slate-300/90 leading-[1.75] tracking-[0.01em] max-w-2xl font-normal">
+            <p className="hero-reveal hero-reveal-4 font-body text-[15px] sm:text-base text-slate-400 !leading-[1.7] max-w-xl font-normal">
               {PROFILE.experienceSummary} {PROFILE.tagline}
             </p>
 
@@ -98,13 +98,7 @@ export default function Hero() {
               <MagneticButton>
                 <a
                   href={PROFILE.resumeUrl}
-                  onClick={(e) => {
-                    if (PROFILE.resumeUrl === '#resume-placeholder') {
-                      e.preventDefault();
-                      const contactEl = document.getElementById('resume-notice');
-                      if (contactEl) contactEl.classList.remove('hidden');
-                    }
-                  }}
+                  download
                   className="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-lg bg-white/[0.04] text-slate-100 text-sm font-semibold border border-white/[0.12] hover:border-teal-400/50 hover:bg-white/[0.07] transition-all"
                 >
                   <Download className="w-4 h-4 text-teal-300" />
@@ -112,13 +106,6 @@ export default function Hero() {
                 </a>
               </MagneticButton>
             </div>
-
-            <p
-              id="resume-notice"
-              className="hidden text-xs text-teal-200 bg-teal-500/10 border border-teal-400/25 rounded-md px-3.5 py-2 inline-block"
-            >
-              Placeholder: Replace <code className="text-teal-300">PROFILE.resumeUrl</code> with your actual PDF resume link.
-            </p>
           </div>
 
           {/* Right Column: Floating Animated Developer Code Card */}

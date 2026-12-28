@@ -14,7 +14,6 @@ export default function Skills() {
           <SectionHeading
             label="Technical Skills"
             title="Tools & technologies I work with"
-            subtitle="Grouped into backend, frontend, databases, and development tools for easy scanning."
           />
         </Reveal>
 

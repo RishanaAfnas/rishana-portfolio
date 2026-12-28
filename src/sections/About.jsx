@@ -12,7 +12,7 @@ export default function About() {
         <Reveal>
           <SectionHeading
             label="About Me"
-            title="Focused on reliable software and clean architecture"
+            title="Building software for payments and commerce"
           />
         </Reveal>
 
@@ -38,7 +38,7 @@ export default function About() {
               </div>
               <div className="flex justify-between gap-4 border-b border-white/[0.06] pb-3">
                 <dt className="text-slate-500">Experience</dt>
-                <dd className="font-medium text-slate-100 text-right">~4 Years</dd>
+                <dd className="font-medium text-slate-100 text-right">{PROFILE.experience}</dd>
               </div>
               <div className="flex justify-between gap-4">
                 <dt className="text-slate-500">Core Stack</dt>

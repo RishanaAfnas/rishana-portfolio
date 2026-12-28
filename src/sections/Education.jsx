@@ -14,7 +14,6 @@ export default function Education() {
           <SectionHeading
             label="Credentials"
             title="Education & Certifications"
-            subtitle="Update these placeholders with your academic degree and any relevant certifications."
           />
         </Reveal>
 

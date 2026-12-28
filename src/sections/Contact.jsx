@@ -28,10 +28,10 @@ export default function Contact() {
           </p>
         </Reveal>
 
-        <Reveal delay={100} className="mt-12 grid grid-cols-1 sm:grid-cols-3 gap-5">
+        <Reveal delay={100} className="mt-12 grid grid-cols-1 lg:grid-cols-3 gap-5">
           {/* Email Card */}
           <a
-            href={PROFILE.email}
+            href={`mailto:${PROFILE.email}`}
             className="group flex items-center gap-4 p-5 rounded-2xl bg-[#11192C]/90 border border-white/[0.08] hover:border-teal-400/45 hover:-translate-y-0.5 transition-all"
           >
             <div className="w-11 h-11 rounded-xl bg-teal-500/10 border border-teal-400/20 text-teal-300 flex items-center justify-center shrink-0">
@@ -40,7 +40,7 @@ export default function Contact() {
             <div className="min-w-0">
               <p className="text-xs font-medium text-slate-500">Email</p>
               <p className="text-sm font-semibold text-slate-100 truncate group-hover:text-teal-300 transition-colors">
-                {PROFILE.emailDisplay}
+                {PROFILE.email}
               </p>
             </div>
           </a>
