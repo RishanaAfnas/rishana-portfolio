@@ -23,7 +23,7 @@ export default function About() {
             ))}
           </Reveal>
 
-          <Reveal className="lg:col-span-4 bg-[#11192C]/90 rounded-2xl border border-white/[0.08] p-7 space-y-5" delay={160}>
+          <Reveal className="lg:col-span-4 lg:-mt-28 bg-[#11192C]/90 rounded-2xl border border-white/[0.08] p-7 space-y-5" delay={160}>
             <h3 className="text-xs font-semibold uppercase tracking-[0.18em] text-slate-300">
               Quick Profile
             </h3>

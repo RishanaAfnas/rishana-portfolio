@@ -43,6 +43,19 @@ h1, h2, h3, h4 {
   }
 }
 
+.hero-float {
+  animation: heroFloat 6s ease-in-out infinite;
+}
+
+@keyframes heroFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
 .reveal-base {
   opacity: 0;
   transform: translateY(20px);
@@ -57,7 +70,8 @@ h1, h2, h3, h4 {
 
 @media (prefers-reduced-motion: reduce) {
   .hero-reveal,
-  .reveal-base {
+  .reveal-base,
+  .hero-float {
     opacity: 1 !important;
     transform: none !important;
     animation: none !important;
